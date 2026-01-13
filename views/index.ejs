@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include('partials/head', { title: 'Wedding Invitation' }) %>
+
+<body>
+
+<section class="hero">
+  <h1>Wedding Celebration</h1>
+  <p>10 February 2026</p>
+</section>
+
+<section class="events">
+  <h2>Wedding Events</h2>
+  <div class="event-list">
+    <div class="event">Haldi</div>
+    <div class="event">Sangeet</div>
+    <div class="event">Wedding</div>
+    <div class="event">Reception</div>
+  </div>
+</section>
+
+<section class="venue">
+  <h2>Venue</h2>
+  <p>Venue Name, City</p>
+</section>
+
+<section class="invite-form">
+  <h2>Generate Your Invitation</h2>
+  <form action="/invite" method="POST">
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <button type="submit">View Invitation</button>
+  </form>
+</section>
+
+<%- include('partials/footer') %>
+</body>
+</html>

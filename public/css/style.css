@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fdf8f3;
+    color: #333;
+    text-align: center;
+}
+
+.hero {
+    padding: 80px 20px;
+    background: #fff;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+.event-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.event {
+    padding: 15px 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.invite-form input {
+    padding: 12px;
+    width: 250px;
+}
+
+.invite-form button {
+    padding: 12px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+}
